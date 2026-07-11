@@ -1,0 +1,124 @@
+.products-grid4{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 700px;
+    width: 100%;
+}
+
+.product-card4{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: relative;
+    transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.product-card4.hit {
+    grid-column: span 2;
+}
+
+.product-card4.hit::before{
+    content: "Хит продажей";
+    position:absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #ff3b30;
+    color: #fff;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    z-index: 10;
+}
+
+.product.img4 {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.product.img4 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-actions4{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+
+    transition: opacity 200ms ease-in;
+}
+
+.action-btn4{
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007aff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    opacity: 0;
+    transform: scale(0.9);
+
+    transition: background-color 200ms ease, transform 250ms ease-in, opacity 250ms ease-in;
+}
+
+
+.product-img4:hover .product-actions4 {
+  opacity: 1;
+  transition: opacity 200ms ease-out;
+}
+
+
+.product-img4:hover .action-btn4 {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 250ms ease-out 200ms, transform 250ms ease-out 200ms;
+}
+
+
+.action-btn4:hover {
+  background-color: #0056b3;
+}
+
+
+.action-btn4:active {
+  transform: scale(0.95);
+  background-color: #003d82;
+}
+
+
+.product-info4 {
+  padding: 16px;
+  background: #fff;
+}
+
+
+.product-name4 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+
+.product-price4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+}
